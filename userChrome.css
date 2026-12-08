@@ -6,9 +6,6 @@
    Full Support: Light, Dark, System, HCM & prefers-contrast (macOS, Windows, Linux)
    ========================================================================== */
 
-/* 1. IMPORT PROTON ICONS */
-@import url("proton-icons.css");
-
 /* --------------------------------------------------------------------------
    2. GLOBAL DESIGN SYSTEM TOKENS & PLATFORM THEME (Proton Values)
    -------------------------------------------------------------------------- */
